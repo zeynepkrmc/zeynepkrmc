@@ -5,12 +5,12 @@
 A passionate Computer Engineer focused on bridging the gap between robust Backend systems and cutting-edge Artificial Intelligence. Currently pursuing my Master's degree and working on innovative projects ranging from energy forecasting to immersive game environments.
 </p>
 
-- 🔭 **Current Focus:** Developing a  AI models.
-- 🏛️ **Creative Projects:** Recreating a game using Unreal Engine.
-- 🤖 **AI & LLM:** Specialized in **RAG (Retrieval-Augmented Generation)** and multi-agent systems (check out my **ShopHelper** project!).
-- 🌱 **Learning:** Deepening my knowledge in **Deep Learning** and advanced **Data Structures**.
-- 🎯 **Goal:** Aspiring engineering opportunities with a focus on AI integration.
-- 💬 **Ask me about:** Python, Node.js, **Machine Learning**, and Backend Architecture.
+-  **Current Focus:** Developing a  AI models.
+-  **Creative Projects:** Recreating a game using Unreal Engine.
+-  **AI & LLM:** Specialized in **RAG (Retrieval-Augmented Generation)** and multi-agent systems (check out my **ShopHelper** project!).
+-  **Learning:** Deepening my knowledge in **Deep Learning** and advanced **Data Structures**.
+-  **Goal:** Aspiring engineering opportunities with a focus on AI integration.
+-  **Ask me about:** Python, Node.js, **Machine Learning**, and Backend Architecture.
   
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
